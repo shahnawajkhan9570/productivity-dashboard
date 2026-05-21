@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: black;
+    color: white;
+}
+/* <!-- step-1 --> */
+/* <!-- position:absolute --> */
+/* box1 ko position:absolute dene pe box1 upar uth jaye ga aur box2 uske niche aa jaye ga  */
+#box1{
+    height: 200px;
+    width: 300px;
+    background-color: red;
+    position: absolute;
+}
+#box2{
+    height: 220px;
+    width: 340px;
+    background-color: rgb(17, 0, 255);
+}
+#box3{
+    height: 280px;
+    width: 350px;
+    background-color: rgb(51, 255, 0);
+}
+/* <!-- step-2 --> */
+/* <!-- position:relative --> */
+#box{
+    height: 400px;
+    width: 400px;
+    background-color: green;
+    position: relative;
+}
+#small{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(235, 222, 42);
+    position: absolute;
+    left: 20%;
+}
+/* <!-- step-3 --> */
+/* <!-- position:fixed --> */
+#homepage{
+    height: 3000px;
+    width: 100%;
+    background-color: rgb(134, 159, 181);
+}
+#side{
+    height: 400px;
+    width: 200px;
+    background-color: red;
+    /* position: fixed; */
+    right: 0;
+    top: 50%;
+}
+/* <!-- step-4 --> */
+/* <!-- position:sticky --> */
+#parent{
+    width: 100%;
+    background-color: black;
+}
+#child{
+    height: 2000px;
+    width: 100%;
+    background-color: #555;
+}
+#child2{
+    height: 2000px;
+    width: 100%;
+    background-color: #333;
+}
+#sticky{
+    width: 300px;
+    height: 200px;
+    background-color: blue;
+    position: sticky;
+    top: 0;
+}

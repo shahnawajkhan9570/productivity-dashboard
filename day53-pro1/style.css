@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background: #000;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+p{
+    color: transparent;
+    font-size: 2.3rem;
+    background-image: url(https://media.tenor.com/agFP33l54LEAAAAC/sziv%C3%A1rv%C3%A1ny-h%C3%A1tt%C3%A9r-rainbow-background.gif);
+    background-clip: text;
+    cursor: pointer;
+}

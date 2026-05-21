@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body {
+    background: #111;
+    color: white;
+    font-family: Arial;
+    display: flex;
+    /* text-align: center; */
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.piano {
+    margin-top: 50px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.key {
+    width: 80px;
+    height: 200px;
+    background: white;
+    border-radius: 10px;
+    color: black;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.key.active {
+    background: #ffd54f;
+    transform: scale(0.95);
+    box-shadow: 0 0 20px #ffd54f;
+}
+h1{
+    background-image: url(https://media.tenor.com/agFP33l54LEAAAAC/sziv%C3%A1rv%C3%A1ny-h%C3%A1tt%C3%A9r-rainbow-background.gif);
+    color: transparent;
+    background-clip: text;
+    font-size: 3rem;
+}

@@ -1,0 +1,27 @@
+// operators in js
+
+// 1. Arthmetic Operators -> +, -, *, /, %, **
+
+// 2. Assignment Operators -> =, +=, -=, *=, /=, %=
+
+// 3. Comparison Operators -> ==, ===, !=, !==, >, <, >=, <=
+
+// 4. Logical Operators -> &&, ||, !
+
+// 5. Ternary Operators -> constion ? doThis : doThat
+
+// 6. Type Checking Operators ->  typeof,  instanceof
+
+// 7. string operator -> + (for concatenation)
+
+// 8. spread / rest operator -> ... (very important in modern js)
+
+// 9. nullish coalescing oprerator -> ?? (fallback only when null / undefined)
+
+// 10. optional chaining -> ?. (safe access to nested values)
+
+// 11. variable hoisting in js
+
+
+// 12. understanding condition operator in javascript - ['if', 'else', 'if-else', 'else0if', 'Ternary operator', 'switch'] 
+   

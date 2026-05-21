@@ -1,0 +1,38 @@
+<!-- introduction to js -->
+   <!-- . js eak scripting language hai -->
+   <!-- . computers ko binary number samjh aati hai -->
+   <!-- . binary number -> 01010101 -->
+   <!-- .compiler/interpreter  ye computer aur hmare beech hota hai jo language ko  convert karta hai -->
+   <!-- . brendan eich ne js ko banaya tha 15 se 16 din mein -->
+   <!-- . version es6 -->
+   <!-- . js sirf browser ke liye banayi gayi thi -->
+ 
+<!-- why it is important  --> 
+   <!-- . q ki website pe animation ke liye aur interation ke liya lagbhag har parkar ka koi engagement create karne ke liye js use hoti hai -->
+ 
+<!-- what can it do for you ? --> 
+   <!-- . engagement, interation, animation, validstion -->
+
+<!-- script tag use karke attach karna hai js ko --> 
+   <!-- . <script src="script.js"></script> -->
+
+<!-- js ko browser mein run karna hai  -->
+
+<!-- var, let, const   -->
+   <!-- .var ->  iski value badal sakte hai  -->
+   <!-- .let -> iski bhi value badal sakte hai -->
+   <!-- .const -> iski value nhi badal sakte  -->
+
+<!-- console, prompt, alert -->
+
+<!-- string kya hoti hai -->
+    <!-- . "" -->
+
+<!-- slice template string split replace includes -->
+    <!-- . eg-> "harsh bhai kaise ho".slice(4,9) -> 'h bha' -->
+
+
+
+<!-- `` -> backtick -->
+
+ 

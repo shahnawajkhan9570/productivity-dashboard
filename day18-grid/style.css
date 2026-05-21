@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    color: white;
+}
+html, body{
+    height: 100%;
+    width:  100%;
+    background-color: black;
+}
+
+/* project-1 */
+parent{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    display: grid;
+
+    grid-template-columns:400px 1fr;
+    grid-template-rows: 100px 1fr 100px;
+
+    grid-template-areas: "header header"
+                        "aside section"
+                        "footer footer";
+
+    grid-gap: 10px;
+   
+}
+header{
+    grid-area: header;
+    background-color: aqua;
+}
+aside{
+    grid-area: aside;
+    background-color: lightgray;
+}
+section{
+    grid-area: section;
+    background-color: rgb(45, 15, 216);
+}
+footer{
+    grid-area: footer;
+    background-color: rgb(255, 0, 123);
+}
+
+
+/* project-2 */
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: #555;
+    margin-top: 80px;
+    display: grid;
+    grid-gap: 10px;
+
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 80px 1fr 1fr;
+
+    grid-template-areas: "header1 header1 header1"
+                        "section1 section1 section1"
+                        "footer-left footer-center footer-right"
+                        ;
+
+}
+header1{
+    grid-area: header1;
+    background-color: red;
+}
+section1{
+    grid-area: section1;
+    background-color: green;
+}
+footer-left{
+    grid-area: footer-left;
+    background-color: #504949;
+}
+footer-center{
+    grid-area: footer-center;
+    background-color: #b618ac;
+}
+footer-right{
+    grid-area: footer-right;
+    background-color: #c9c91f;
+}
+
+
+/* project-3 */
+#third{
+    height: 100%;
+    width: 100%;
+    background-color: #333;
+    margin-top: 80px;
+    display: grid;
+    grid-gap: 10px;
+
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 150px 300px 1fr 1fr;
+
+    grid-template-areas: "header2 header2 header2"
+                        "section2 section2 section2"
+                        "footer3-left footer3-center-top footer3-right "
+                        "footer3-left footer3-center-bottom footer3-right"
+                        ;
+
+}
+
+header2{
+    grid-area: header2;
+    background-color: yellow;
+}
+section2{
+    grid-area: section2;
+    background-color: rgb(38, 0, 255);
+}
+footer3-left{
+    grid-area: footer3-left;
+    background-color: darkcyan;
+}
+footer3-center-top{
+    grid-area: footer3-center-top;
+    background-color: #b618ac;
+}
+footer3-center-bottom{
+    grid-area: footer3-center-bottom;
+    background-color: #1fafc9;
+}
+footer3-right{
+    grid-area: footer3-right;
+    background-color: #504949;
+}
+
+/* project-4 */
+
+#fourth{
+   height: 100%;
+    width: 100%;
+    background-color: #333;
+    margin-top: 80px;
+    display: grid;
+    grid-gap: 10px;
+
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+
+    grid-template-areas: "header-left header-center header-right"
+                        "header-left section-center section-right"
+                        "bottom-left bottom-left section-right "
+                        ; 
+}
+
+header-left{
+    grid-area: header-left;
+    background-color: green;
+}
+header-center{
+    grid-area: header-center;
+    background-color: pink;
+}
+header-right{
+    grid-area: header-right;
+    background-color: blue;
+}
+section-left{
+    grid-area: section-left;
+    background-color: yellow;
+}
+section-center{
+    grid-area: section-center;
+    background-color: #fff;
+}
+section-right{
+    grid-area: section-right;
+    background-color: mediumorchid;
+}
+bottom-left{
+    grid-area: bottom-left;
+    background-color: rgb(48, 172, 194);
+}
+bottom-center{
+    grid-area: bottom-center;
+    background-color: darkolivegreen;
+}
+bottom-right{
+    grid-area: bottom-right;
+    background-color: rgb(185, 38, 180);
+}

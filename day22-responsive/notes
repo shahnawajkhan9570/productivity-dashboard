@@ -1,0 +1,8 @@
+absolute units -> fixed value, eg-> px,cm,pt,mm,in
+
+relative units -> depend karti hai kisi chiz pe, eg-> %, vh, vw, rem, em, vmax, vmin,
+
+1vw -> 
+rem -> depends on html font size
+em -> depends on nearest path
+% -> depends on parent 

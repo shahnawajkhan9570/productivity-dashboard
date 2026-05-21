@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: black;
+    color: white;
+}
+#box{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    border: 5px solid white;
+    border-radius: 5px;
+}
+/* concept-1 */
+
+/* button{
+    background-color: red;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+    
+}
+button:active{ 
+    scale: 0.95;
+    
+} */
+
+
+/* concept-2 */
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+button{
+    background-color: red;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+    
+}
+button:active{ 
+    scale: 0.95;
+    
+}
+h1{
+    font-size: 70px;
+    background-color: #494141;
+    padding: 40px 50px;
+    border-radius: 10px;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- position -->
+     <!-- aur jisme position:absolute laga rahe ga usme left, right, top, bottom, z-index de, sakte hai -->
+
+    <!-- step-1 -->
+     <!-- position:absolute -->
+      <div id="box1"></div>
+      <div id="box2"></div>
+      <div id="box3"></div>  <br> <br>
+
+    <!-- step-2 -->
+     <!-- position:relative -->
+      <!-- isme parent(box) ko position relative dene se aur child(small) ko position absolute dene se left aur right, bottom, top, z-index denge to parent ke hi andar move hoga -->
+      <div id="box">
+         <div id="small"></div>
+      </div>  <br><br>
+    
+    <!-- step-3 -->
+     <!-- position:fixed -->
+      <!-- isme child(side) ko position fixed dene pe use left right kuch bhi de sakte hai aur scroll karne pe child fixed hi rahe ga  -->
+      <div id="homepage">
+        <div id="side"></div>
+      </div>  <br><br>
+
+    <!-- step-4 -->
+     <!-- position:sticky -->
+      <!-- agar aapka eak div hai jiska andar eak aur element hai jo sticky hai to wo element scroll karte karte upar chipak jaye gaand tab tak wahi rahe ga jab tak aapka pura parent scroll nhi ho jata -->
+       <div id="parent">
+        <div id="child">
+            <h1>Lorem ipsum dolor sit amet consectetur adipisicing elit. Est quam culpa hic, vel ducimus distinctio quibusdam velit dolore optio asperiores accusamus doloribus facere amet veritatis, ab necessitatibus ullam harum aut officiis natus impedit odit quod? Possimus debitis, delectus cupiditate exercitationem beatae quia dicta voluptate expedita quae unde magnam obcaecati perferendis.</h1>
+            <div id="sticky"></div>
+        </div>
+        <div id="child2"></div>
+       </div>
+
+</body>
+</html>

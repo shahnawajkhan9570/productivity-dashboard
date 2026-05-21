@@ -1,0 +1,110 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@keyframes changebgc{
+    from{
+        background-image: url(https://images.unsplash.com/photo-1764255908876-2d6a84dce14c?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-size: cover;
+        border-radius: 0px;
+        scale: 1;
+        transform: translatex(0);
+         transform: rotate(0deg); 
+
+    }
+    to{
+        background-image: url(https://plus.unsplash.com/premium_photo-1668902827053-5e658875af31?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-size: cover;
+        border-radius: 50%;
+        scale: 0;
+        transform: translatex(300px);
+         transform: rotate(360deg); 
+    }
+}
+.box{
+    height: 400px;
+    width: 400px;
+    box-shadow: inset  0rem 0rem 1rem red;
+   
+}
+.box:hover{
+     animation: changebgc 5s infinite forwards alternate;
+} */
+
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@property --rotate {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes borderAnimate{
+    from {
+          --rotate: 0deg;
+    }
+
+    to{
+        --rotate: 360deg;
+    }
+}
+.box{
+    max-width: 400px;
+    padding-inline: 10px ;
+    padding-bottom: 10px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 1rem;
+    background: linear-gradient(black) padding-box,
+    conic-gradient(from var(--rotate),black, black, rgb(255, 0, 106),black) border-box;
+    border: 0px solid rgba(255, 255, 255, 0);
+    animation: borderAnimate 5s infinite;
+    animation-timing-function: linear;
+    animation-play-state: paused;
+    transition: all 0.3s linear;
+
+}
+.box:hover{
+    animation-play-state: running;
+    border-width: 7px;
+    box-shadow: 0px 0px 60px rgb(255, 0, 106);
+    text-shadow: 0px 0px 10px rgb(255, 0, 106);
+    color: rgb(255, 0, 128);
+}
+.box img{
+    width: 100%;
+}
+p{
+    font-size: 1.4rem;
+    font-weight: 100;
+}

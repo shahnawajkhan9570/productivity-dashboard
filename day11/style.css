@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: black;
+    color: white;
+}
+/* <!-- step-1 --> */
+#box1{
+    height: 300px;
+    width: 300px;
+    background-color: green;
+}
+#box2{
+    height: 300px;
+    width: 300px;
+    background-color: rgb(4, 0, 128);
+}
+/* <!-- step-2 --> */
+#box{
+    height: 300px;
+    width: 300px;
+    background: linear-gradient(red,green, yellow);
+}
+/* direction bhi change kar sakte hai */
+#boxa{
+    height: 300px;
+    width: 300px;
+    background: linear-gradient(to right, red, pink, blue);
+}
+/* <!-- step-3 --> */
+#box3{
+    height: 300px;
+    width: 300px;
+    background: radial-gradient(green, red, pink);
+
+}
+/* <!-- step-4 --> */
+#box4{
+    height: 300px;
+    width: 350px;
+    background: conic-gradient(red, green, yellow, red);
+}
+/* <!-- step-4 --> */
+#box5{
+    height: 300px;
+    width: 400px;
+    background-image: url(https://images.unsplash.com/photo-1761839258671-6495fdc188b3?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+}
+/* <!-- step-6 --> */
+#box6{
+    height: 300px;
+    width: 400px;
+    background-color: rgb(196, 41, 175);
+    margin-top: 50px;
+    margin-left: 80px;margin-bottom: 20px;
+    /* agra margin sirf denege to sab taraf se move kar lega */
+
+    padding-left: 50px;
+    padding-top: 70px;
+}
+/* <!-- step-7 --> */
+button{
+    font-size: 30px;
+    margin-top: 50px;
+    margin-left: 80px;
+
+    padding-top: 30px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 30px;
+  
+    
+    /* padding: 5px 10px; */
+}
+/* <!-- step-8 --> */
+#box8{
+    height: 300px;
+    width: 400px;
+    background-color: white;
+    border: 10px solid red;        /* style- dashed,solid,dotted, none*/
+
+    border-radius: 50%;
+}
+
+

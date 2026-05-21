@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: black;
+    color: white;
+}
+/* 1. Create Element. */
+
+/* button{
+    background-color: red;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+    
+}
+button:active{ 
+    scale: 0.95;
+    
+} */
+
+
+ /* 2. appending a child. */
+
+/* button{
+    background-color: red;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+    
+}
+button:active{ 
+    scale: 0.95;
+    
+} */

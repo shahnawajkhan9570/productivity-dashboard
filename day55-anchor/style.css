@@ -1,0 +1,157 @@
+/* first */
+
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.box{
+    height: 300px;
+    width: 300px;
+
+}
+.box:hover{
+    anchor-name: --some-anchor;
+}
+.red{
+    background-color: rgb(210, 44, 44);
+    
+}
+.blue{
+    background-color: rgb(32, 32, 193);
+    
+}
+.green{
+    background-color: rgb(28, 175, 28);
+}
+
+
+.anchor{
+    background-color: white;
+    border-radius: 10px;
+    position: absolute;
+    height: 50px;
+    width: 70px;
+    top: anchor(top);
+    left: anchor(left);
+    position-anchor: --some-anchor;
+    transition: all 0.3s linear;
+    mix-blend-mode: difference;
+}
+
+ */
+
+
+
+
+
+/* second */
+
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    anchor-name: --some-anchor;
+}
+.box{
+    height: 300px;
+    width: 300px;
+
+}
+.box:hover{
+    anchor-name: --some-anchor;
+    
+}
+.red{
+    background-color: rgb(210, 44, 44);
+    
+}
+.blue{
+    background-color: rgb(32, 32, 193);
+}
+.green{
+    background-color: rgb(28, 175, 28);
+}
+
+.anchor{
+    background-color: white;
+    border-radius: 10px;
+    position: absolute;
+    top: anchor(top);
+    left: anchor(left);
+    bottom: anchor(bottom);
+    right: anchor(right);
+    pointer-events: none;
+    position-anchor: --some-anchor;
+    transition: all 0.3s linear;
+    mix-blend-mode: difference;
+}
+ */
+
+
+/* third */
+
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    anchor-name: --some-anchor;
+}
+.box{
+    padding: 0.8rem 3.5rem;
+    color: white;
+
+}
+.box:hover{
+    anchor-name: --some-anchor;
+    
+}
+.anchor{
+    background-color: rgba(37, 37, 37, 0.973);
+    border-radius: 10px;
+    position: absolute;
+    top: anchor(top);
+    left: anchor(left);
+    bottom: anchor(bottom);
+    right: anchor(right);
+    pointer-events: none;
+    position-anchor: --some-anchor;
+    transition: all 0.3s linear;
+    mix-blend-mode: difference;
+    
+}
+h1{
+    font-size: 2rem;
+    font-weight: 500;
+} */

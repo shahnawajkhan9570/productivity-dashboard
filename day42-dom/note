@@ -1,0 +1,12 @@
+//    DOM -> Document Object Model.
+//    Frontend ki js.
+
+// DOM ke four pillars.
+     // 1. Selection of an Element. -> document.querySelector('')
+            // - querySelector
+            // - getElementById
+            // - querySelectorAll
+
+     // 2. Changing HTML.
+     // 3. Changing CSS.
+     // 4. Event listeners.

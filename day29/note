@@ -1,0 +1,14 @@
+operators in js
+
+1. Arthmetic Operators-> +, -, *, /, %, **
+
+2. Assignment Operators -> =, +=, -=, *=, /=, %=
+
+3. Comparison Operators -> ==, ===, !=, !==, >, <, >=, <=
+
+4. Logical Operators -> &&, ||, !
+
+5. Ternary Operators -> constion ? doThis : doThat
+
+6. Type Checking Operators -> 
+   

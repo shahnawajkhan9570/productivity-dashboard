@@ -1,0 +1,11 @@
+// ### loops & conditionals in javascript
+
+// 0, "", false, null, undefined, NaN -> falsy value
+//  iske alawa koi bhi value truthy hoti hai.
+
+
+
+  // -understanding condition operator in javascript - ['if', 'else', 'else-if', 'if-else',  'Ternary operator', 'switch'] 
+  // - 'for', loop in java script
+  // - 'while', loop in java script
+  

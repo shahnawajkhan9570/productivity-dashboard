@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+/* px */
+.box1 {
+  height: 500px;
+  width: 500px;
+  background-color: red;
+}
+
+/* vw */
+.box2 {
+  height: 300px;
+  width: 50vw;
+  background-color: blue;
+  margin-top: 10px;
+}
+
+/* rem */
+h1 {
+  font-size: 2rem;
+}
+
+/* em */
+p {
+  font-size: 2em;
+}
+
+.parent {
+  height: 400px;
+  width: 400px;
+  background-color: green;
+}
+.parent .child {
+  height: 50%;
+  width: 50%;
+  background-color: yellow;
+}/*# sourceMappingURL=style.css.map */

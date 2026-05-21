@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@keyframes changebgc{
+    from{
+        background-color: white;
+        border-radius: 0px;
+        scale: 1;
+    }
+    to{
+        background-color: rgba(220, 20, 60, 0.81);
+        border-radius: 50%;
+        scale: 0;
+    }
+}
+.box{
+    height: 400px;
+    width: 400px;
+    box-shadow: inset  0rem 0rem 1rem red;
+    animation: changebgc 8s infinite forwards alternate;
+} 
+
+
+/* infinite-> ye chalta rahe ga */
+
+/* forward-> Matlab animation complete hone ke baad last frame ki state hold karega (back to original nahi jayega). */
+
+/* alternate-> aage aur piche jata rahe ga */
+
+
+

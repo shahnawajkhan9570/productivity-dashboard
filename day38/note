@@ -1,0 +1,23 @@
+// - More Function in js - [ Anonymous, High Order, Callback, First Class, Pure Function, Impure Function].
+
+// - Understanding Scoping in js - [ Global Scoping, Function Scoping].
+
+// - Understanding - [ Closures, Scoping Rules]
+
+
+
+// ### ARRAYS
+
+// - what are arrays in js and how to create an array.
+
+// - Understand how to accessing elemeter in array.
+
+// Function on array - [push, pop, shift, unshift, indexOf, array destructuring, filter, some, map, reduce, spread operator, slice, reverse, sort, join, toString ].
+
+//- Iterating Over Array - [ for loop, forEach].
+
+//- Undrstanding What are Object in js - [ Key value pair].
+
+// - Creating Objects, Accessing Properties, Deleting Properties, Nested Objects.
+
+// - Recognise How Objects Are Stored, Traverse Keys of an Object, Array as Object.

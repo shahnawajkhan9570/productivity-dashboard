@@ -1,0 +1,60 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-image: url(https://images.unsplash.com/photo-1763760523160-4b6f9375ddc5?q=80&w=709&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: top;
+}
+:root{
+    --x:400px;
+    --y:400px;
+}
+.box{
+    height: 100%;
+    width: 100%;
+    background: radial-gradient(200px at var(--x) var(--y), rgba(224, 222, 222, 0), rgba(11, 11, 11, 0.844));
+} */
+
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+:root{
+    --x:400px;
+    --y:400px;
+}
+
+.box{
+    height: 100%;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+    background: radial-gradient(200px at var(--x) var(--y), rgba(224, 222, 222, 0), rgba(0, 0, 0, 0.977));
+}
+.bg-video{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2; 
+}
+
+

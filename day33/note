@@ -1,0 +1,8 @@
+// 1. print numbes from 1 to 10.
+// 2. print only even Number 1 to 20.
+// 3. print Number 10 to 1.
+// 4. print the word "yes" 5 times
+// 5. print wether numbers from 1 to 10 are even or odd. for each number, check: even -> "Even", else -> "odd".
+// 6. ask user for a number say if it's positive and negative usre prompt() and a Conditional.
+// 7. ask user's age and check if eligible to vote (age >= 18)
+// 8. print multiplication table of 5 use loop to print 5 * 1 to 5 * 10.

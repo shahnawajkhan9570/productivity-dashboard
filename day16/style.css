@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+#main1{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    perspective: 500px;  /* rotate-x */
+}
+/* step-1 */
+/* rotate */
+#box1{
+height: 350px; 
+width: 300px;
+background-image: url(https://plus.unsplash.com/premium_photo-1671581559799-5d370f768feb?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);    
+background-size: cover;
+transform: rotate(20deg);
+}
+/* step-2 */
+/* rotate-x */
+#box2{
+height: 350px; 
+width: 300px;
+background-image: url(https://images.unsplash.com/photo-1776345021290-cdf1099204ca?q=80&w=889&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);    
+background-size: cover;
+transform: rotateX(40deg);
+}
+/* step-3 */
+/* rotate-y */
+#box3{
+height: 350px; 
+width: 300px;
+background-image: url(https://images.unsplash.com/photo-1761839258623-e232e15f7ff3?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);    
+background-size: cover;
+transform: rotateY(45deg);
+}
+/* step-4 */
+/* rotate-z */
+#box4{
+height: 350px; 
+width: 300px;
+background-image: url(https://images.unsplash.com/photo-1776356682366-18724aa15bec?q=80&w=690&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);    
+background-size: cover;
+transform: rotateZ(70deg);
+}
+
+
+#main2{
+    height: 100%;
+    width: 100%;
+    background-color: #333;
+    padding: 10px;
+
+}
+.card{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+}
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.bottom{
+    height: 40%;
+    width: 100%;
+    position: absolute;
+    bottom: -40%;
+    background: linear-gradient(transparent, black);
+    transition: all ease 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+
+}
+.card:hover .bottom{
+    bottom: 0;
+}
+h3{
+    color: white;
+    font-size: 30px;
+}
+h3 i{
+    color: red;
+    background-color: rgba(255, 255, 255, 0.685);
+    border-radius: 50%;
+    padding: 10px;
+}

@@ -1,0 +1,190 @@
+//promises
+
+// let pr = new Promise(function(resolve, reject) {
+//   let num = Math.floor(Math.random()*10)
+
+//   if (num>5) {
+//     resolve("greater then five");
+//   } else {
+//     reject("less then five");
+//   }
+// });
+
+//   pr.then(function(res) {
+//     console.log(res);
+//   })
+//   .catch(function(err) {
+//     console.log(err);
+//   });
+
+
+//async/await
+
+// let pr = new Promise(function(resolve, reject) {
+//   let success = true;
+
+//   if (success) {
+//     resolve("✔ Data mil gaya");
+//   } else {
+//     reject("❌ Error aa gaya");
+//   }
+// });
+
+// async function abcd(){
+//     try{
+//         let val = await pr;
+//         console.log(val);
+//     } catch (err) {
+//         console.log(err)
+//     }
+// }
+// abcd()
+
+
+//API CAALS
+
+// fetch(`https://randomuser.me/api/`)
+
+// .then(function(notreadleData){
+//     return notreadleData.json()
+// })
+// .then(function(asliData){
+//     console.log(asliData.results[0].name.first)
+// })
+// .catch(function(err){
+//     console.log(err)
+// })
+
+
+//CLASS-62
+//throw new error
+
+// try{
+//     let a = 12
+//     console.log(a.name.age)
+// }
+// catch(err){
+//     throw new Error ("something went wrong from  our side")
+// }
+
+
+
+
+// function getWeather(city){
+//     let apikey = `90f4396826c51b2dfc3b766929f601b2`
+//     fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apikey}`
+// )
+
+//     .then(raw => raw.json())
+//     .then(result =>{
+//         console.log(result)
+//     })
+// }
+// getWeather("bhopal")
+
+or
+
+// async function getWeather(city){
+
+//     try{
+//         let apikey = `90f4396826c51b2dfc3b766929f601b2`;
+
+//         let raw = await fetch( `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apikey}&units=metric` );
+
+//          if(!raw.ok){
+//              throw new Error("City not found.")
+//          }
+//          let real =  await raw.json()
+//          if(real.main.temp < 0){
+//             console.warn(`too cold out there... ${real.main.temp}°C`)
+//          }
+//          else if(real.main.temp > 32){
+//             console.warn(`oo hot out there...${real.main.temp}°C`)
+//          }
+//          else{
+//             console.log(real)
+//          }
+//     }
+//     catch(err){
+//         console.log(err.message);
+//     }
+    
+// }
+// getWeather("darbhanga");
+
+
+
+//Q-2
+
+// const users = [
+//     "aksh@hu.com",
+//     "hdhs@js.com",
+//     "jsns@jfhj.com",
+// ]
+// function sendEmail(email){
+//     return new Promise((resolve,reject)=>{
+
+//         let time = Math.floor(Math.random()*5)
+//         setTimeout(function(){
+//            let probability = Math.floor(Math.random()*10)
+//            if(probability <=5 ) resolve("email successfully send..");
+//            else reject("email not send..")
+//         },time*1000)
+//     })
+// }
+// async function sendEmails(userlist){
+//     let allresponses = userlist.map(function(email){
+//        return sendEmail(email)
+//         .then(function(data){
+//             return data
+//         })
+//         .catch(function(err){
+//             return err
+//         })
+//     })
+//     let ans = await Promise.all(allresponses)
+//     ans.forEach(function(status){
+//         console.log(status)
+//     })
+// }
+// sendEmails(users)
+
+
+
+
+//CASS-64
+//DEBOUNCING
+
+// function debounce(fn, delay){
+//     let timer;
+//     return function(){
+//         clearTimeout(timer)
+//         timer = setTimeout(fn, delay)
+//     }
+// }
+
+// document.querySelector("#search")
+// .addEventListener("input", debounce(function(){
+//     console.log("chala")
+// }, 400))
+
+
+//THROTTLING
+
+// function throttle(fn, delay){
+//     let last = 0
+//     return function(){
+//         const now = Date.now()
+//         if(now - last >= delay){
+//             last = now
+//             fn()
+//         }
+//     }
+// }
+
+// window.addEventListener("mousemove", throttle(function(){
+//     console.log("harsh")
+    
+// }, 2000))
+
+
